@@ -1,1 +1,1 @@
-# Rokori-Ported-For-LineageOS-19.1
+Do this at your own Risk This Apk file has been not tested. if the file is corrupted contact me! :)
